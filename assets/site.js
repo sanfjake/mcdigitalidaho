@@ -7,7 +7,6 @@
   const form = document.querySelector('#quote-form');
   const status = document.querySelector('#contact-status');
   const directEmail = document.querySelector('#direct-email');
-  const packageSelect = document.querySelector('#package');
   document.querySelector('#year').textContent = new Date().getFullYear();
   if (email) {
     directEmail.hidden = false;
@@ -21,9 +20,6 @@
     form.action = endpoint;
     form.method = 'POST';
   }
-  document.querySelectorAll('[data-package]').forEach(link => link.addEventListener('click', () => {
-    if (!form.hidden) packageSelect.value = link.dataset.package;
-  }));
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!endpoint || !form.reportValidity()) return;

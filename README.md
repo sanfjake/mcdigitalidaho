@@ -18,7 +18,7 @@ Connect this GitHub repository in Cloudflare Workers & Pages using Git integrati
 - Confirm ownership of mcdigitalidaho.com, business-name clearance, business registration and chosen branding. No domain purchase or registration is implied by this repository.
 - Create and test a business email. Set contactEmail in assets/config.js to the actual approved business address.
 - If using the quote form, configure an approved HTTPS endpoint, confirm CORS and privacy requirements, then set formEndpoint in assets/config.js. Test delivery, success and failure behavior and add appropriate spam protection. Until configured, the form remains hidden and the website states that quote requests are not open. Never request sensitive patient or payment data via the form.
-- Confirm introductory pricing and written terms, including scope, taxes, cancellation, maintenance, revisions, and domain ownership. No performance or income guarantees.
+- Confirm written terms, including scope, taxes, cancellation, maintenance, revisions, and domain ownership. No performance or income guarantees.
 - Verify business and contact information, accessibility, links and service coverage. Add an appropriate privacy notice before receiving form submissions. Add portfolio examples only after permission and verification.
 - Remove the temporary noindex, nofollow robots meta tag in index.html only after the production domain, contact channel and business details are approved. Add a canonical URL and sitemap once the production domain is confirmed.
 
@@ -28,7 +28,7 @@ Connect this GitHub repository in Cloudflare Workers & Pages using Git integrati
 - assets/styles.css: responsive design and accessibility styles.
 - assets/logo.svg: provisional brand mark.
 - assets/config.js: contact configuration (no secrets).
-- assets/site.js: package selection and configured quote submission.
+- assets/site.js: configured quote submission.
 - _headers: Cloudflare Pages response headers.
 
 The hero illustration is a fictional website example, not a client portfolio piece.
