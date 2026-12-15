@@ -16,6 +16,8 @@ Quote requests use the public email in assets/config.js. The homepage includes a
 
 The portfolio screenshots show Overland Fitness and Mini-Cassia Chiropractic. The founder portrait shows Jake Sanford.
 
-Perrine Bridge photograph by Alaskan Dude (Frank Kovalchek), cropped, resized and encoded as WebP. [Original photograph](https://commons.wikimedia.org/wiki/File:Perrine_Bridge_spanning_the_Snake_River_at_Twin_Falls,_Idaho.jpg) · [CC BY 2.0 license](https://creativecommons.org/licenses/by/2.0/).
+The homepage shows Mount Harrison from Elba Basin in Idaho's Albion Mountains. Mark Dallon photographed it for the U.S. Forest Service on October 18, 2011. The public-domain photograph is served as responsive WebP images. [Original photograph](https://commons.wikimedia.org/wiki/File:Mount_Harrison_%2811877183333%29.jpg).
+
+The earlier Perrine Bridge images are by Alaskan Dude (Frank Kovalchek), cropped, resized and encoded as WebP. [Original photograph](https://commons.wikimedia.org/wiki/File:Perrine_Bridge_spanning_the_Snake_River_at_Twin_Falls,_Idaho.jpg) · [CC BY 2.0 license](https://creativecommons.org/licenses/by/2.0/).
 
 DM Sans and Instrument Serif are self-hosted under the SIL Open Font License. The license texts are in assets/.
