@@ -2,7 +2,7 @@
 
 Static, mobile-first business website for a Southern Idaho web design and digital services business. No framework, build step, paid fonts, external images or runtime dependency required.
 
-Intended domain: mcdigitalidaho.com (registration and ownership not verified).
+Production domain: mcdigitalidaho.com. The www hostname is also configured on the Cloudflare Pages project.
 Repository: sanfjake/mcdigitalidaho, main branch. Repository is public; never commit private client information, passwords, API keys, or credentials.
 
 ## Local preview
@@ -16,11 +16,11 @@ Connect this GitHub repository in Cloudflare Workers & Pages using Git integrati
 ## Required before public launch
 
 - Confirm ownership of mcdigitalidaho.com, business-name clearance, business registration and chosen branding. No domain purchase or registration is implied by this repository.
-- Create and test a business email. Set contactEmail in assets/config.js to the actual approved business address.
-- If using the quote form, configure an approved HTTPS endpoint, confirm CORS and privacy requirements, then set formEndpoint in assets/config.js. Test delivery, success and failure behavior and add appropriate spam protection. Until configured, the form remains hidden and the website states that quote requests are not open. Never request sensitive patient or payment data via the form.
+- Verify the forwarding destination for help@mcdigitalidaho.com and test inbound delivery before enabling the website contact link in production. The mail link is available with JavaScript disabled.
+- If using the quote form, configure an approved HTTPS endpoint, confirm CORS and privacy requirements, then set formEndpoint in assets/config.js. Test delivery, success and failure behavior and add appropriate spam protection. Until configured, the form remains hidden and visitors can request a quote by email. Never request sensitive patient or payment data via the form.
 - Confirm written terms, including scope, taxes, cancellation, maintenance, revisions, and domain ownership. No performance or income guarantees.
 - Verify business and contact information, accessibility, links and service coverage. Add an appropriate privacy notice before receiving form submissions. Add portfolio examples only after permission and verification.
-- Remove the temporary noindex, nofollow robots meta tag in index.html only after the production domain, contact channel and business details are approved. Add a canonical URL and sitemap once the production domain is confirmed.
+- Confirm the canonical URL, robots.txt and sitemap.xml on the custom domain. The pages.dev production hostname carries a noindex response header.
 
 ## File layout
 
